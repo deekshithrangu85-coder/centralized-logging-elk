@@ -1,0 +1,60 @@
+2026-04-27T12:18:07.569+05:30  INFO 26600 --- [main] c.e.Centrailize.CentrailizeApplication   : Starting CentrailizeApplication using Java 17.0.12 with PID 26600 (C:\Users\deeks\Downloads\Centrailize\Centrailize\target\classes started by deeks in C:\Users\deeks\Downloads\Centrailize\Centrailize)
+2026-04-27T12:18:07.575+05:30  INFO 26600 --- [main] c.e.Centrailize.CentrailizeApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-04-27T12:18:09.011+05:30  INFO 26600 --- [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-04-27T12:18:09.029+05:30  INFO 26600 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-27T12:18:09.030+05:30  INFO 26600 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-04-27T12:18:09.115+05:30  INFO 26600 --- [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1466 ms
+2026-04-27T12:18:09.605+05:30  WARN 26600 --- [main] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-04-27T12:18:09.787+05:30  INFO 26600 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-27T12:18:09.866+05:30  INFO 26600 --- [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-04-27T12:18:09.876+05:30  INFO 26600 --- [main] c.e.Centrailize.CentrailizeApplication   : Started CentrailizeApplication in 2.919 seconds (process running for 3.48)
+2026-04-27T12:18:13.095+05:30  INFO 26600 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-27T12:18:13.096+05:30  INFO 26600 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-27T12:18:13.100+05:30  INFO 26600 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-04-27T12:18:13.179+05:30  INFO 26600 --- [http-nio-8080-exec-1] com.example.Centrailize.TestController   : Test API called
+2026-04-27T12:18:16.102+05:30  INFO 26600 --- [http-nio-8080-exec-2] com.example.Centrailize.TestController   : Test API called
+2026-04-27T12:18:16.439+05:30  INFO 26600 --- [http-nio-8080-exec-3] com.example.Centrailize.TestController   : Test API called
+2026-04-27T12:18:16.646+05:30  INFO 26600 --- [http-nio-8080-exec-4] com.example.Centrailize.TestController   : Test API called
+2026-04-27T12:18:16.840+05:30  INFO 26600 --- [http-nio-8080-exec-5] com.example.Centrailize.TestController   : Test API called
+2026-04-27T12:18:17.161+05:30  INFO 26600 --- [http-nio-8080-exec-6] com.example.Centrailize.TestController   : Test API called
+2026-04-27T12:18:17.357+05:30  INFO 26600 --- [http-nio-8080-exec-7] com.example.Centrailize.TestController   : Test API called
+2026-04-27T12:18:17.510+05:30  INFO 26600 --- [http-nio-8080-exec-8] com.example.Centrailize.TestController   : Test API called
+2026-04-27T12:18:17.699+05:30  INFO 26600 --- [http-nio-8080-exec-9] com.example.Centrailize.TestController   : Test API called
+2026-04-27T12:18:18.138+05:30  INFO 26600 --- [http-nio-8080-exec-10] com.example.Centrailize.TestController   : Test API called
+2026-04-27T12:18:26.739+05:30  INFO 26600 --- [http-nio-8080-exec-1] com.example.Centrailize.TestController   : Test API called
+2026-04-27T12:18:26.907+05:30  INFO 26600 --- [http-nio-8080-exec-2] com.example.Centrailize.TestController   : Test API called
+2026-04-27T12:18:27.297+05:30  INFO 26600 --- [http-nio-8080-exec-3] com.example.Centrailize.TestController   : Test API called
+2026-04-27T12:20:36.708+05:30  INFO 26600 --- [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-27T12:20:36.758+05:30  INFO 26600 --- [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-27T12:20:48.436+05:30  INFO 4556 --- [main] c.e.Centrailize.CentrailizeApplication   : Starting CentrailizeApplication using Java 17.0.12 with PID 4556 (C:\Users\deeks\Downloads\Centrailize\Centrailize\target\classes started by deeks in C:\Users\deeks\Downloads\Centrailize\Centrailize)
+2026-04-27T12:20:48.441+05:30  INFO 4556 --- [main] c.e.Centrailize.CentrailizeApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-04-27T12:20:49.865+05:30  INFO 4556 --- [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-04-27T12:20:49.878+05:30  INFO 4556 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-27T12:20:49.879+05:30  INFO 4556 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-04-27T12:20:49.951+05:30  INFO 4556 --- [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1439 ms
+2026-04-27T12:20:50.555+05:30  WARN 4556 --- [main] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-04-27T12:20:50.845+05:30  INFO 4556 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-27T12:20:50.982+05:30  INFO 4556 --- [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-04-27T12:20:51.005+05:30  INFO 4556 --- [main] c.e.Centrailize.CentrailizeApplication   : Started CentrailizeApplication in 3.196 seconds (process running for 3.786)
+2026-04-27T12:22:30.125+05:30  INFO 4556 --- [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-27T12:22:30.165+05:30  INFO 4556 --- [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-27T13:19:04.442+05:30  INFO 27936 --- [main] c.e.Centrailize.CentrailizeApplication   : Starting CentrailizeApplication using Java 17.0.12 with PID 27936 (C:\Users\deeks\Downloads\Centrailize\Centrailize\target\classes started by deeks in C:\Users\deeks\Downloads\Centrailize\Centrailize)
+2026-04-27T13:19:04.446+05:30  INFO 27936 --- [main] c.e.Centrailize.CentrailizeApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-04-27T13:19:05.971+05:30  INFO 27936 --- [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-04-27T13:19:05.986+05:30  INFO 27936 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-27T13:19:05.986+05:30  INFO 27936 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-04-27T13:19:06.106+05:30  INFO 27936 --- [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1596 ms
+2026-04-27T13:19:06.995+05:30  WARN 27936 --- [main] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-04-27T13:19:07.237+05:30  INFO 27936 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-04-27T13:19:07.325+05:30  INFO 27936 --- [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-04-27T13:19:07.334+05:30  INFO 27936 --- [main] c.e.Centrailize.CentrailizeApplication   : Started CentrailizeApplication in 3.733 seconds (process running for 4.321)
+2026-04-27T13:19:07.413+05:30  INFO 27936 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-27T13:19:07.414+05:30  INFO 27936 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-27T13:19:07.415+05:30  INFO 27936 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-04-27T13:19:07.457+05:30  INFO 27936 --- [http-nio-8080-exec-1] com.example.Centrailize.TestController   : Test API called
+2026-04-27T13:19:34.554+05:30  INFO 27936 --- [http-nio-8080-exec-4] com.example.Centrailize.TestController   : Test API called
+2026-04-27T13:19:35.018+05:30  INFO 27936 --- [http-nio-8080-exec-5] com.example.Centrailize.TestController   : Test API called
+2026-04-27T13:19:35.420+05:30  INFO 27936 --- [http-nio-8080-exec-6] com.example.Centrailize.TestController   : Test API called
+2026-04-27T13:19:35.807+05:30  INFO 27936 --- [http-nio-8080-exec-3] com.example.Centrailize.TestController   : Test API called
+2026-04-27T13:23:58.891+05:30  INFO 27936 --- [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-27T13:23:58.936+05:30  INFO 27936 --- [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete

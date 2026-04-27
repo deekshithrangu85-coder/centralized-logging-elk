@@ -1,0 +1,8 @@
+filebeat.inputs:
+  - type: log
+    enabled: true
+    paths:
+      - /logs/app.log
+
+output.elasticsearch:
+  hosts: ["http://host.docker.internal:9200"]
